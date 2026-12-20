@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Kevin Dennis Mazali
 
-Master's student in **data technology** (main profile: artificial intelligence) at NTNU Trondheim. I completed a bachelor's in **data engineering — system development** (Aug 2023 – Jun 2026). I enjoy building practical and scalable solutions, with a special interest in web development and applied AI.
+Master's student in **data technology** (main profile: artificial intelligence) at NTNU Trondheim. I completed a bachelor's in **data engineering — system development** (Aug 2023 – Jun 2026). I enjoy building practical and scalable solutions, with a special interest in web development and applied AI. I'm also interested in **finance**, which I explore through my [Explaining Markets](#-selected-projects) agent and the course **TIØ4146 — Finance for Science and Technology Students**.
 
 Talk to an AI that knows my portfolio: **[kevindmazali.me](https://kevindmazali.me)**
 
@@ -24,7 +24,7 @@ Received grade **A**. Developed with **Kaamya Shinde** and **Piscada AS** in Tro
 ## 🌟 Selected Projects
 
 **Explaining Markets** *(ongoing)* — AI agent for the Explaining Markets competition. After a company reports earnings, it predicts how the stock reacts the next day relative to peers that quarter.  
-**Stack:** Python, Modal, OpenAI · **Live:** [Streamlit app](https://explaining-markets-agent-fwbn8nvafzed3fchxufia8.streamlit.app/) · **Repo:** [explaining-markets-agent](https://github.com/kdm-kev-NTNU/explaining-markets-agent)
+**Stack:** Python, Modal, OpenAI · **Live:** [Web app](https://web-production-b39dbcc1.up.railway.app/) · **Repo:** [explaining-markets-agent](https://github.com/kdm-kev-NTNU/explaining-markets-agent)
 
 **AboutMe — portfolio & AI** *(finished Sep 2026)* — Personal site and digital CV with document-grounded chat and live voice. Built as a RAG demo on **Vue**, **TypeScript**, **Spring Boot**, **Spring AI**, **OpenAI**, and **PostgreSQL / pgvector**.  
 **Live:** [kevindmazali.me](https://kevindmazali.me) · **Repo:** [AboutMe](https://github.com/kdm-kev-NTNU/AboutMe)
