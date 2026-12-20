@@ -8,7 +8,7 @@ Talk to an AI that knows my portfolio: **[kevindmazali.me](https://kevindmazali.
 
 ## 🎓 Education
 
-- **Master's in Data Technology** — Artificial Intelligence *(NTNU, Aug 2026 – Jun 2028)* · civil engineer (sivilingeniør) track, 120 credits
+- **Master's in Computer Technology** — Artificial Intelligence *(NTNU, Aug 2026 – Jun 2028)* · civil engineer (sivilingeniør) track, 120 credits
 - **Bachelor's in Engineering, Data — System Development** *(NTNU, Aug 2023 – Jun 2026)* · 180 credits
 
 ---
